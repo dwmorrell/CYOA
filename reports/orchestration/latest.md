@@ -1,6 +1,6 @@
 # Orchestration report
 
-Generated 2026-11-30T09:08:16.868Z by `npm run orchestrate`.
+Generated 2026-12-04T09:05:02.803Z by `npm run orchestrate`.
 
 ## Software work items (dependency order)
 
